@@ -1,7 +1,7 @@
 'use client'
 
 import React, { useEffect, useRef, useState } from "react"
-import { DB2Project, Project, Row, TransformField } from "../api/data_parsing";
+import { DB2Project, Project } from "../api/data_parsing";
 import { ProjectCard } from "./_components/_components";
 import { contact_redirect } from "../page";
 import initSqlJs from "sql.js";
