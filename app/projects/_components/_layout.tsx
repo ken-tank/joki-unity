@@ -115,7 +115,7 @@ export function ProjectInfo({ data }: {
         </div>
         <div className="lg:h-[494px]">
             <ProjectCard title="Video Demo">
-                {data?.video != "" ? <iframe className="aspect-video lg:w-[720px]"
+                {data?.yt_id != "" ? <iframe className="aspect-video lg:w-[720px]"
                     title="YouTube video player"
                     src={data.yt_id ? `https://www.youtube.com/embed/${data.yt_id}` : undefined}
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
