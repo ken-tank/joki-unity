@@ -122,7 +122,7 @@ export default function Projects() {
     }) {
         const url = "/joki-unity/projects/" + data?.path||"404";
         const label = data?.name||"No Name";
-        const imgData = data?.thumbnail||undefined;
+        const imgData = data?.yt_id ? `https://img.youtube.com/vi/${data.yt_id}/sddefault.jpg` : undefined;
         const platformIcon: { [key: string]: string} = {
             'Windows': "/joki-unity/icons/platform/windows.png",
             'Android': "/joki-unity/icons/platform/android.png",
