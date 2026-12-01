@@ -1,10 +1,13 @@
-export function ProjectCard({children, bodyClassName, className, title}: {
+import { Ref } from "react"
+
+export function ProjectCard({children, bodyClassName, className, title, ref}: {
     children?: React.ReactNode,
     title?: string,
     bodyClassName?: string,
     className?: string,
+    ref?: Ref<HTMLDivElement> | undefined,
 }) {
-    return <div className={"card overflow-y-hidden " + className}>
+    return <div ref={ref} className={"card overflow-y-hidden " + className}>
         <h2 className="border-b border-neutral-600 pb-3 font-bold">{title}</h2>
         <div className={"flex flex-col gap-2 overflow-y-auto h-full " + bodyClassName}>
             {children}

@@ -287,6 +287,7 @@ export function ProjectMoto() {
 export function ProjectMyAds() {
 
     const items = [
+        {label: "Kurir MBG Simulator", link: "https://play.google.com/store/apps/details?id=com.KenTank.MBGDriverSim"},
         {label: "Mudik Rush", link: "https://play.google.com/store/apps/details?id=com.KenTank.MudikRush"},
         {label: "Pocket Game: Bouncer", link: "https://play.google.com/store/apps/details?id=com.KenTank.Bouncer"},
         {label: "Lari Masbro", link: "https://play.google.com/store/apps/details?id=com.kentank.larimasbro"},
